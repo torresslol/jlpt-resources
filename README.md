@@ -50,6 +50,8 @@ The JLPT is usually held twice a year, in July and December. See [JLPT test date
 
 Use it on [the web](https://okjlpt.com/en/papers) or on [iPhone / iPad](https://okjlpt.com/en/download). Pricing: [okjlpt.com/en/pricing](https://okjlpt.com/en/pricing).
 
+Step-by-step guide: [OK JLPT Guide: Practice JLPT Past Papers Online (N5–N1)](https://aquamarine-oboe-96f.notion.site/OK-JLPT-Guide-Practice-JLPT-Past-Papers-Online-N5-N1-3fd315aa3db0808cb639e7338a19603c).
+
 ## Official resources
 
 - [JLPT official website](https://www.jlpt.jp/e/)

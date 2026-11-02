@@ -50,6 +50,8 @@
 
 [網頁版](https://okjlpt.com/zh-Hant/papers) · [iPhone / iPad App](https://okjlpt.com/zh-Hant/download) · [價格](https://okjlpt.com/zh-Hant/pricing)
 
+使用指南：[OK JLPT 使用指南：線上刷日檢考古題（N5–N1）](https://aquamarine-oboe-96f.notion.site/OK-JLPT-N5-N1-3fd315aa3db080f88daadad1bc303108)
+
 ## 官方資料
 
 - [JLPT 官方網站](https://www.jlpt.jp/)
