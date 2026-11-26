@@ -8,6 +8,18 @@ A free, curated guide to preparing for the **Japanese-Language Proficiency Test 
 
 Maintained by the team behind **[OK JLPT](https://okjlpt.com/en)**, a website and iPhone / iPad app for practicing JLPT past papers online.
 
+## Free High-Frequency JLPT Vocabulary PDFs (N1–N5)
+
+Words ranked by how many past JLPT exams (2010–2026) they appeared in, with kana readings, part of speech, English definitions, and frequency bars. Direct download (no sign-up):
+
+| Level | Words | Past exams analyzed | Direct PDF download |
+| --- | ---: | --- | --- |
+| **N1** | 166 | 32 exams (2010–2026, ≥5 exams) | [JLPT-N1-High-Frequency-Vocab-166.pdf](https://github.com/torresslol/jlpt-resources/raw/main/pdfs/en/JLPT-N1-High-Frequency-Vocab-166.pdf) |
+| **N2** | 240 | 32 exams (2010–2026, ≥8 exams) | [JLPT-N2-High-Frequency-Vocab-240.pdf](https://github.com/torresslol/jlpt-resources/raw/main/pdfs/en/JLPT-N2-High-Frequency-Vocab-240.pdf) |
+| **N3** | 133 | 29 exams (2010–2025, ≥8 exams) | [JLPT-N3-High-Frequency-Vocab-133.pdf](https://github.com/torresslol/jlpt-resources/raw/main/pdfs/en/JLPT-N3-High-Frequency-Vocab-133.pdf) |
+| **N4** | 94 | 7 exams (2010–2021, ≥3 exams) | [JLPT-N4-High-Frequency-Vocab-94.pdf](https://github.com/torresslol/jlpt-resources/raw/main/pdfs/en/JLPT-N4-High-Frequency-Vocab-94.pdf) |
+| **N5** | 145 | 4 exams (2010–2018, ≥3 exams) | [JLPT-N5-High-Frequency-Vocab-145.pdf](https://github.com/torresslol/jlpt-resources/raw/main/pdfs/en/JLPT-N5-High-Frequency-Vocab-145.pdf) |
+
 ## Practice past papers online
 
 | Level | Past papers | Vocabulary | Grammar |
